@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Q1 Project</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-image: url("https://i.pinimg.com/736x/e9/90/49/e99049db636b7450a140e5230065257e.jpg"); /* make sure the file name matches! */
+            background-size: cover;       /* cover full screen */
+            background-position: center;  /* center it */
+            background-repeat: no-repeat; /* no tiling */
+            background-attachment: fixed; /* stays in place while scrolling */
+        }
+        header {
+            background-color: #ff99cc;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-family: "Trebuchet MS", Verdana, sans-serif; 
+        }
+        header h1 {
+            font-size: 36px;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+        header h3 {
+            font-weight: normal;
+            margin-top: 5px;
+        }
+        main {
+            width: 85%;
+            margin: 20px auto;
+            background: rgba(255, 255, 255, 0.9); /* transparent overlay for readability */
+            padding: 20px;
+            border-radius: 15px;
+        }
+        h2 {
+            color: #cc0066;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 5px;
+        }
+        ul {
+            margin-left: 40px;
+        }
+        a {
+            color: #cc0066;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        form {
+            margin-top: 20px;
+        }
+        form div {
+            margin-bottom: 10px;
+        }
+        label {
+            display: inline-block;
+            width: 100px;
+            font-weight: bold;
+        }
+        input, textarea {
+            padding: 5px;
+            width: 60%;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        input[type="submit"] {
+            background-color: #cc0066;
+            color: white;
+            border: none;
+            width: auto;
+            padding: 8px 16px;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background-color: #99004d;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            background: #333;
+            color: white;
+        }
+        .work-img {
+            display: block;
+            margin: 15px auto;
+            max-width: 90%;
+            border-radius: 10px;
+            border: 2px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>My Personal Portfolio ⭐</h1> <!-- star added instead of ! -->
+        <h3>Raycee Jayvene G. Po | 9 - Sapphire</h3>
+    </header>
+
+    <main>
+        <!-- About Me -->
+        <section>
+            <h2>About Me ⭐</h2>
+            <p>Hello! I’m <span style="color:#cc0066; font-weight:bold;">Raycee</span>, a student who loves to learn, explore, and create.  
+            I enjoy discovering new ideas, expressing myself through writing and music, and growing every day as I take on new challenges.  
+            This portfolio is a glimpse into who I am and what I like. ⭐</p>
+        </section>
+
+        <!-- Skills and Interests -->
+        <section>
+            <h2>My Skills & Interests ⭐</h2>
+            <ul>
+                <li>Writing ✍️</li>
+                <li>Playing Volleyball 🏐</li>
+                <li>Listening to Music 🎶</li>
+            </ul>
+        </section>
+
+        <!-- My Works -->
+        <section>
+            <h2>My Works ⭐</h2>
+            <p>Here are two of my personal favorites: my <span style="color:#cc0066;">Slambook</span> and my <span style="color:#cc0066;">Top 3 Spotify Artists & Albums</span>.</p>
+            <img src="slambook.png" alt="My Slambook" class="work-img">
+            <img src="spotify-top3.png" alt="My Top 3 Spotify Artists" class="work-img">
+        </section>
+
+        <!-- Gallery & Links -->
+        <section>
+            <h2>Gallery & Links ⭐</h2>
+            <p>Visit one of my favorite sites for coding practice:  
+                <a href="https://www.w3schools.com" target="_blank">W3Schools</a>
+            </p>
+        </section>
+
+        <!-- Contact Form -->
+        <section>
+            <h2>Contact Me ⭐</h2>
+            <form>
+                <div>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name">
+                </div>
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                <div>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+                <div>
+                    <input type="submit" value="Send">
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        raycee po | 9 - sapphire
+    </footer>
+</body>
+</html>
